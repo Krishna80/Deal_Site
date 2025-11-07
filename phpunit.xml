@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<phpunit>
+	<testsuites>
+		<testsuite name = "tests">
+			<directory>tests</directory>
+		</testsuite>
+	</testsuites>
+	<filter>
+		<whitelist processUncoveredFielsFromWhitelist="true">
+			<file>script/checkdeal.php</file>
+			<file>script/checkenquiry.php</file>
+			<file>script/checkuser.php</file>
+		</whitelist>
+	</filter>
+</phpunit>

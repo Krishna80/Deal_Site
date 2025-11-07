@@ -1,0 +1,2 @@
+<p>Welcome to Del's Deals, we specialise in end-of-line products and sales of assets of bankrupt companies.</p>
+		<p>We sell whatever we can get our hands on so keep checking and you might find a bargain! Electronics, furniture, office supplies, you name it we might sell it!</p>
